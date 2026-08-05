@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 - Zone Not Found - Khelo Free Fire</title>
+    <meta name="description"
+        content="Error 404 - The page you are looking for has been eliminated or does not exist." />
+    <link rel="icon" type="image/png" href="Pictures/khelo_free_fire_logo.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+        .error-section {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle, #222 0%, #000 100%);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .error-code {
+            font-family: 'Teko', sans-serif;
+            font-size: 10rem;
+            color: #d50000;
+            line-height: 1;
+            text-shadow: 0 0 30px rgba(213, 0, 0, 0.5);
+            animation: pulse 2s infinite;
+        }
+
+        .error-msg {
+            font-family: 'Teko', sans-serif;
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .error-desc {
+            font-family: 'Roboto', sans-serif;
+            color: #888;
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .home-btn {
+            padding: 15px 40px;
+            background: #FFB900;
+            color: #000;
+            font-family: 'Teko', sans-serif;
+            font-size: 1.5rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: 700;
+            clip-path: polygon(10% 0, 100% 0, 100% 70%, 90% 100%, 0 100%, 0 30%);
+            transition: all 0.3s;
+        }
+
+        .home-btn:hover {
+            background: #fff;
+            box-shadow: 0 0 20px rgba(255, 185, 0, 0.6);
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+                text-shadow: 0 0 30px rgba(213, 0, 0, 0.5);
+            }
+
+            50% {
+                opacity: 0.8;
+                text-shadow: 0 0 10px rgba(213, 0, 0, 0.2);
+            }
+
+            100% {
+                opacity: 1;
+                text-shadow: 0 0 30px rgba(213, 0, 0, 0.5);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Simple Header for 404 -->
+    <header class="custom-header">
+        <div class="header-content">
+            <img src="Pictures/khelo_free_fire_logo.png" alt="Khelo Free Fire Logo" class="header-logo" />
+        </div>
+    </header>
+
+    <div class="error-section">
+        <div class="error-code">404</div>
+        <div class="error-msg">Safe Zone Not Found</div>
+        <p class="error-desc">The map coordinates you entered are invalid. The page might have been eliminated by the
+            enemy or moved to a new location.</p>
+        <a href="index.html" class="home-btn">Return to Lobby</a>
+    </div>
+
+    <script src="js/animations.js"></script>
+</body>
+
+</html>

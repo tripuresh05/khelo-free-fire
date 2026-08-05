@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khelo Free Fire - Official Fan Blog</title>
+    <meta name="description"
+        content="Your ultimate source for the latest Free Fire news, tips, tricks, and event updates. Stay ahead of the game with our official fan blog." />
+    <!-- Social Media Tags -->
+    <meta property="og:title" content="Khelo Free Fire - Official Fan Blog" />
+    <meta property="og:description"
+        content="Your ultimate source for the latest Free Fire news, tips, tricks, and event updates." />
+    <meta property="og:image" content="Pictures/hero_banner.jpg" />
+    <meta property="og:url" content="https://khelo-free-fire.netlify.app" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="Pictures/khelo_free_fire_logo.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="custom-header">
+        <div class="header-content">
+            <img src="Pictures/khelo_free_fire_logo.png" alt="Khelo Free Fire Logo" class="header-logo" />
+        </div>
+        <nav class="nav-links">
+            <a href="./index.html" class="active">Home</a>
+            <a href="pages/News.html">News</a>
+            <a href="pages/Tips.html">Tips & Tricks</a>
+            <a href="404.html" class="disabled">Esports</a>
+            <a href="pages/Contact.html">Contact Us</a>
+
+            <!-- Music Enabled -->
+            <audio id="background-music" src="Song/Thememusic.mp3" autoplay loop></audio>
+            <button id="toggle-music" class="music-btn">Music On/Off</button>
+            <script src="js/music-toggle.js"></script>
+        </nav>
+        <form class="search-form" action="404.html" method="get">
+            <input type="text" name="search" placeholder="Search..." />
+            <button type="submit">GO</button>
+        </form>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal">BATTLE IN STYLE</h1>
+            <a href="https://play.google.com/store/apps/details?id=com.dts.freefiremax" class="hero-btn reveal"
+                target="_blank">FREE TO PLAY</a>
+        </div>
+    </section>
+
+    <!-- LATEST UPDATES -->
+    <!-- LATEST NEWS (Official Style) -->
+    <section class="latest-news-module" style="background-color: #f9f9f9;">
+        <div class="section-header-row reveal"
+            style="display: flex; justify-content: space-between; align-items: center; max-width: 1300px; margin: 0 auto 40px; padding: 0 20px;">
+            <h2 class="latest-news-title"
+                style="font-family: 'Teko', sans-serif; font-size: 4rem; text-transform: uppercase;">LATEST NEWS</h2>
+            <a href="pages/News.html" class="view-all-link"
+                style="font-family: 'Teko', sans-serif; font-size: 1.5rem; text-decoration: none; color: #000; font-weight: 700;">VIEW
+                ALL >></a>
+        </div>
+
+        <div class="news-grid" style="padding-bottom: 50px;">
+            <!-- Article 1: Winterlands -->
+            <div class="news-card reveal" onclick="window.location.href='pages/Winterlands.html'"
+                style="cursor: pointer; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202512/9f2b7a858baa49d7f3d858e19617a818.jpg"
+                        class="news-thumb" alt="Winterlands">
+                </div>
+                <div class="news-info" style="padding: 20px;">
+                    <div class="news-meta" style="color: #888; font-family: 'Teko', sans-serif; margin-bottom: 5px;">
+                        <span class="news-date" style="color: #FFB900; font-weight: 700;">12/12/2025</span> | <span
+                            class="news-category">ANNOUNCEMENT</span>
+                    </div>
+                    <h3 class="news-title" style="font-size: 1.4rem; line-height: 1.2;">Dive into Free Fire Winterlands:
+                        Dreamspace for a festive adventure</h3>
+                </div>
+            </div>
+
+            <!-- Article 2: Digimon -->
+            <div class="news-card reveal" onclick="window.location.href='pages/DigimonCollab.html'"
+                style="cursor: pointer; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202512/c8f8cb19e28a2f661d6528e4fc3ee58f.jpg"
+                        class="news-thumb" alt="Digimon Collab">
+                </div>
+                <div class="news-info" style="padding: 20px;">
+                    <div class="news-meta" style="color: #888; font-family: 'Teko', sans-serif; margin-bottom: 5px;">
+                        <span class="news-date" style="color: #FFB900; font-weight: 700;">02/12/2025</span> | <span
+                            class="news-category">COLLABORATION</span>
+                    </div>
+                    <h3 class="news-title" style="font-size: 1.4rem; line-height: 1.2;">Calling on courage and
+                        evolution: Free Fire kicks off collaboration with Digimon Adventure</h3>
+                </div>
+            </div>
+
+            <!-- Article 3: Esports -->
+            <div class="news-card reveal" onclick="window.location.href='pages/EsportsChampions.html'"
+                style="cursor: pointer; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202511/1ba5e066c1fa66a9b192dc6b943187cb.png"
+                        class="news-thumb" alt="Esports Win">
+                </div>
+                <div class="news-info" style="padding: 20px;">
+                    <div class="news-meta" style="color: #888; font-family: 'Teko', sans-serif; margin-bottom: 5px;">
+                        <span class="news-date" style="color: #FFB900; font-weight: 700;">19/11/2025</span> | <span
+                            class="news-category">ESPORTS</span>
+                    </div>
+                    <h3 class="news-title" style="font-size: 1.4rem; line-height: 1.2;">Thailand’s Buriram United
+                        Esports Triumphs as Free Fire’s New World Champion</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAME FEATURES -->
+    <section class="section-module alt">
+        <div class="section-decoration reveal"></div>
+        <h2 class="section-title slide-right">GAME FEATURES</h2>
+
+        <div class="tips-container">
+            <div class="tip-card reveal" onclick="window.location.href='pages/Tips.html'">
+                <h3>Beginner Guide</h3>
+                <p>Start your journey to Booyah!</p>
+            </div>
+            <div class="tip-card reveal" onclick="window.location.href='pages/Tips.html'">
+                <h3>Pro Settings</h3>
+                <p>Optimize for Headshots</p>
+            </div>
+            <div class="tip-card reveal" onclick="window.location.href='pages/Tips.html'">
+                <h3>Map Secrets</h3>
+                <p>Hidden loot locations</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="custom-footer">
+        <p>&copy; 2025 KheloFreeFire. All rights reserved.</p>
+        <div class="footer-socials">
+            <a href="404.html">YouTube</a>
+            <a href="404.html">Instagram</a>
+            <a href="404.html">Discord</a>
+        </div>
+    </footer>
+
+    <script src="js/animations.js"></script>
+
+</body>
+
+</html>

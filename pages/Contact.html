@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Khelo Free Fire</title>
+    <meta name="description"
+        content="Contact Khelo Free Fire - Send us your feedback, tips, or business inquiries. We love hearing from the Free Fire community." />
+    <!-- Social Media Tags -->
+    <meta property="og:title" content="Contact Us - Khelo Free Fire" />
+    <meta property="og:image" content="../Pictures/khelo_free_fire_logo.png" />
+    <link rel="icon" type="image/png" href="../Pictures/khelo_free_fire_logo.png" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+        /* Contact Specific Styles */
+        .contact-section {
+            padding: 80px 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            width: 100%;
+            background: #111;
+            border: 1px solid #333;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(255, 185, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: #FFB900;
+        }
+
+        .contact-title {
+            font-family: 'Teko', sans-serif;
+            font-size: 3.5rem;
+            color: #FFB900;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(255, 185, 0, 0.3);
+            text-align: center;
+        }
+
+        .contact-form-group {
+            margin-bottom: 25px;
+        }
+
+        .contact-label {
+            display: block;
+            color: #fff;
+            font-family: 'Teko', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .contact-input,
+        .contact-textarea {
+            width: 100%;
+            background: #0a0a0a;
+            border: 1px solid #333;
+            padding: 15px;
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .contact-input:focus,
+        .contact-textarea:focus {
+            outline: none;
+            border-color: #FFB900;
+            box-shadow: 0 0 15px rgba(255, 185, 0, 0.2);
+            background: #151515;
+        }
+
+        .contact-textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #FFB900;
+            color: #000;
+            font-family: 'Teko', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 15px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            clip-path: polygon(5% 0, 100% 0, 100% 70%, 95% 100%, 0 100%, 0 30%);
+            margin-top: 20px;
+        }
+
+        .submit-btn:hover {
+            background: #fff;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(255, 185, 0, 0.5);
+        }
+
+        @media screen and (max-width: 768px) {
+            .contact-container {
+                padding: 30px 20px;
+            }
+
+            .contact-title {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="custom-header">
+        <div class="header-content">
+            <img src="../Pictures/khelo_free_fire_logo.png" alt="Khelo Free Fire Logo" class="header-logo" />
+        </div>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="News.html">News</a>
+            <a href="Tips.html">Tips & Tricks</a>
+            <a href="Contact.html" class="active">Contact Us</a>
+            <!-- Music Enabled -->
+            <audio id="background-music" src="../Song/Thememusic.mp3" autoplay loop></audio>
+            <button id="toggle-music" class="music-btn">Music On/Off</button>
+            <script src="../js/music-toggle.js"></script>
+        </nav>
+        <form class="search-form" action="../404.html" method="get">
+            <input type="text" name="search" placeholder="Search..." />
+            <button type="submit">GO</button>
+        </form>
+    </header>
+
+    <div class="news-ticker">
+        <marquee behavior="scroll" direction="left">
+            OFFICIAL KHELO FREE FIRE CONTACT • SEND US YOUR FEEDBACK • BUSINESS INQUIRIES • COMMUNITY SUPPORT •
+        </marquee>
+    </div>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+        <div class="contact-container slide-left">
+            <h1 class="contact-title">Get In Touch</h1>
+            <form action="../404.html" method="post">
+                <div class="contact-form-group">
+                    <label for="name" class="contact-label">Survivor Name</label>
+                    <input type="text" id="name" name="name" class="contact-input" placeholder="Enter your name"
+                        required>
+                </div>
+                <div class="contact-form-group">
+                    <label for="email" class="contact-label">Email Address</label>
+                    <input type="email" id="email" name="email" class="contact-input" placeholder="Enter your email"
+                        required>
+                </div>
+                <div class="contact-form-group">
+                    <label for="message" class="contact-label">Message</label>
+                    <textarea id="message" name="message" class="contact-textarea" placeholder="What's on your mind?"
+                        required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="custom-footer">
+        <div class="footer-socials">
+            <a href="../404.html">Instagram</a>
+            <a href="../404.html">YouTube</a>
+            <a href="../404.html">Discord</a>
+            <a href="../404.html">Twitter</a>
+        </div>
+        <p>&copy; 2025 Khelo Free Fire. All rights reserved. | <a href="../404.html"
+                style="color:#888; text-decoration: none;">Privacy Policy</a></p>
+    </footer>
+
+    <script src="../js/animations.js"></script>
+</body>
+
+</html>

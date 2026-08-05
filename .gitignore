@@ -1,0 +1,29 @@
+# Backup & Archive files (protects local backups from being pushed)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.bak
+
+# Environment & Credentials (precautionary)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.pfx
+
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js dependencies (if added in future)
+node_modules/
+npm-debug.log*

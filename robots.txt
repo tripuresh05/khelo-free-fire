@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khelo-free-fire.netlify.app/sitemap.xml

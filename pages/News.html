@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News - Khelo Free Fire</title>
+    <meta name="description"
+        content="Latest Free Fire News - Get the most recent updates, patch notes, collaborations, and esports announcements for Garena Free Fire." />
+    <!-- Social Media Tags -->
+    <meta property="og:title" content="News - Khelo Free Fire" />
+    <meta property="og:description" content="Latest Free Fire News, Updates, and Patch Notes." />
+    <meta property="og:image" content="../Pictures/hero_banner.jpg" />
+    <link rel="icon" type="image/png" href="../Pictures/khelo_free_fire_logo.png" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/news-page.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="custom-header">
+        <div class="header-content">
+            <img src="../Pictures/khelo_free_fire_logo.png" alt="Khelo Free Fire Logo" class="header-logo" />
+        </div>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="News.html" class="active">News</a>
+            <a href="Tips.html">Tips & Tricks</a>
+            <a href="Contact.html">Contact Us</a>
+            <!-- Music Enabled -->
+            <audio id="background-music" src="../Song/Thememusic.mp3" autoplay loop></audio>
+            <button id="toggle-music" class="music-btn">Music On/Off</button>
+            <script src="../js/music-toggle.js"></script>
+        </nav>
+        <form class="search-form" action="../404.html" method="get">
+            <input type="text" name="search" placeholder="Search..." />
+            <button type="submit">GO</button>
+        </form>
+    </header>
+
+    <!-- NEWS PAGE HERO -->
+    <section class="page-hero">
+        <h1 class="page-hero-title reveal">LATEST NEWS</h1>
+    </section>
+
+    <!-- NEWS GRID -->
+    <div class="news-page-container">
+        <!-- Filters (Optional visual only) -->
+        <div class="news-filters reveal">
+            <button class="filter-btn active">ALL</button>
+            <button class="filter-btn">ANNOUNCEMENTS</button>
+            <button class="filter-btn">COLLABORATION</button>
+            <button class="filter-btn">ESPORTS</button>
+        </div>
+
+        <div class="news-listing-grid" id="newsGrid">
+            <!-- Article 1: Winterlands -->
+            <div class="news-card reveal" onclick="window.location.href='Winterlands.html'" style="cursor: pointer;">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202512/9f2b7a858baa49d7f3d858e19617a818.jpg"
+                        class="news-thumb" alt="Winterlands">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">12/12/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">ANNOUNCEMENT</span>
+                    </div>
+                    <h3 class="news-title">Dive into Free Fire Winterlands: Dreamspace for a festive adventure</h3>
+                    <a href="Winterlands.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 2: Digimon -->
+            <div class="news-card reveal" onclick="window.location.href='DigimonCollab.html'" style="cursor: pointer;">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202512/c8f8cb19e28a2f661d6528e4fc3ee58f.jpg"
+                        class="news-thumb" alt="Digimon">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">02/12/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">COLLABORATION</span>
+                    </div>
+                    <h3 class="news-title">Calling on courage and evolution: Free Fire kicks off collaboration with
+                        Digimon Adventure</h3>
+                    <a href="DigimonCollab.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 3: Esports -->
+            <div class="news-card reveal" onclick="window.location.href='EsportsChampions.html'"
+                style="cursor: pointer;">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202511/1ba5e066c1fa66a9b192dc6b943187cb.png"
+                        class="news-thumb" alt="Esports">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">19/11/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">ESPORTS</span>
+                    </div>
+                    <h3 class="news-title">Thailand’s Buriram United Esports Triumphs as Free Fire’s New World Champion
+                    </h3>
+                    <a href="EsportsChampions.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 4: OB51 Patch Notes -->
+            <div class="news-card reveal">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/202510/2b7f6ab16cea03beecb929262825b2bd.jpg"
+                        class="news-thumb" alt="OB51 Patch Notes">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">29/10/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">PATCH NOTE</span>
+                    </div>
+                    <h3 class="news-title">OB51 PATCH NOTES</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 5: Naruto -->
+            <div class="news-card reveal">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20258/9183577762f0c5b038a89792663a6528.jpg"
+                        class="news-thumb" alt="Naruto Collab">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">15/08/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">COLLABORATION</span>
+                    </div>
+                    <h3 class="news-title">The Battle Reignites in Free Fire x NARUTO SHIPPUDEN Chapter 2: Ninja War
+                    </h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 6: OB50 Patch Notes -->
+            <div class="news-card reveal">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20257/2c310004f2e0a93cd3e89e5da8bc91a9.jpg"
+                        class="news-thumb" alt="OB50 Patch Notes">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">30/07/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">PATCH NOTE</span>
+                    </div>
+                    <h3 class="news-title">OB50 PATCH NOTES</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 7: Squid Game Invite (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20257/095c728c70f075fb969932f1c0b6b20f.jpg"
+                        class="news-thumb" alt="Squid Game Invite">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">18/07/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">COLLABORATION</span>
+                    </div>
+                    <h3 class="news-title">Incoming Invite: Step into Netflix’s Squid Game universe in Garena Free Fire
+                    </h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 8: Squid Game Crossover (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20256/f97df77fe444f8eee8b76c399fc7ca49.jpg"
+                        class="news-thumb" alt="Squid Game Drop">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">26/06/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">COLLABORATION</span>
+                    </div>
+                    <h3 class="news-title">Netflix’s Squid Game is dropping into Garena Free Fire in a surprise 8th
+                        anniversary crossover</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 9: 8th Anniversary (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20256/3fe7feec69108f571f70f3be93a84752.jpg"
+                        class="news-thumb" alt="8th Anniversary">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">23/06/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">ANNOUNCEMENT</span>
+                    </div>
+                    <h3 class="news-title">Garena Free Fire Turns 8: A Celebration of Infinite Rewards, Iconic
+                        Collectibles</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 10: OB49 Patch Notes (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20255/792f0508b08f3f324bd37eefcd07e2ed.jpg"
+                        class="news-thumb" alt="OB49 Patch Notes">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">21/05/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">PATCH NOTE</span>
+                    </div>
+                    <h3 class="news-title">OB49 PATCH NOTES</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 11: Solara Map (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20255/0159aa2205d107f187ab90174deb945c.jpg"
+                        class="news-thumb" alt="Solara Map">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">20/05/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">ANNOUNCEMENT</span>
+                    </div>
+                    <h3 class="news-title">Free Fire introduces “Solara” – first new map in three years</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+
+            <!-- Article 12: Feb Patch Notes (Hidden) -->
+            <div class="news-card reveal news-item-hidden">
+                <div class="news-thumb-wrapper">
+                    <img src="https://dl.dir.freefiremobile.com/common/web_event/official2.ff.garena.all/20252/03953017c87a1c3395c47ded6f850cd6.jpg"
+                        class="news-thumb" alt="Patch Notes">
+                </div>
+                <div class="news-info">
+                    <div class="news-meta">
+                        <span class="news-date">19/02/2025</span>
+                        <span class="news-divider">|</span>
+                        <span class="news-category">PATCH NOTE</span>
+                    </div>
+                    <h3 class="news-title">Patch Notes</h3>
+                    <a href="../404.html" class="news-link">Read More ></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="load-more-container">
+            <button class="load-more-btn">LOAD MORE</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="custom-footer">
+        <p>&copy; 2025 KheloFreeFire. All rights reserved.</p>
+        <div class="footer-socials">
+            <a href="../404.html">YouTube</a>
+            <a href="../404.html">Instagram</a>
+            <a href="../404.html">Discord</a>
+        </div>
+    </footer>
+
+    <script src="../js/animations.js"></script>
+    <script src="../js/news-loader.js"></script>
+
+</body>
+
+</html>
